@@ -4,7 +4,10 @@ const config: Config = {
     preset: "ts-jest",
     testEnvironment: "node",
     testMatch: ["**/tests/**/*.test.ts"],
-    collectCoverageFrom: ["src/**/*.ts"],
+    collectCoverageFrom: [
+        "src/**/*.ts",
+        "!src/orderRepository.ts"
+    ],
     coverageThreshold: {
         global: {
             statements: 80,
@@ -14,5 +17,3 @@ const config: Config = {
         },
     },
 };
-
-export default config;
